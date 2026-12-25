@@ -1,0 +1,11 @@
+[MEMORY]
+Offset0=0x18D4
+Offset1=0x20D4
+Offset2=0x20D4
+Offset3=0x20D4
+Memory Usage Estimate(Code)=0xDB4
+Memory Usage Estimate(Data)=0x4190
+Memory Usage Estimate(Retain)=0x0
+Memory Usage Estimate(RetainBlocks)=0x0
+Memory Usage Estimate(Temporary variables)=0xAB
+Offset4=0x414

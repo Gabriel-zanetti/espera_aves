@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# CCW Solution File, CCW Software 23.0
+VisualStudioVersion = 14.0.23107.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{A6F45E2C-46AC-4E2B-9F75-4E058226B5AB}") = "Controller", "Controller\Controller.acfproj", "{EEF3C822-908A-485B-BC85-2B43D65EB15F}"
+EndProject
+Project("{A6F45E2C-46AC-4E2B-9F75-4E058226B5AB}") = "PVc Project", "PVc Project\PVc Project.acfproj", "{99999999-9999-9999-9999-999999999999}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		On-line|Any CPU = On-line|Any CPU
+		Simulação|Any CPU = Simulação|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEF3C822-908A-485B-BC85-2B43D65EB15F}.On-line|Any CPU.ActiveCfg = On-line|Any CPU
+		{EEF3C822-908A-485B-BC85-2B43D65EB15F}.On-line|Any CPU.Build.0 = On-line|Any CPU
+		{EEF3C822-908A-485B-BC85-2B43D65EB15F}.Simulação|Any CPU.ActiveCfg = Simulação|Any CPU
+		{EEF3C822-908A-485B-BC85-2B43D65EB15F}.Simulação|Any CPU.Build.0 = Simulação|Any CPU
+		{99999999-9999-9999-9999-999999999999}.On-line|Any CPU.ActiveCfg = On-line|Any CPU
+		{99999999-9999-9999-9999-999999999999}.Simulação|Any CPU.ActiveCfg = Simulação|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

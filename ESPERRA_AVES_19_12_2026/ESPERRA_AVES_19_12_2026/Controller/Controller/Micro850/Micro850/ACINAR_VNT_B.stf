@@ -1,0 +1,50 @@
+FUNCTION_BLOCK ACINAR_VNT_B
+#info= QLD
+BOF
+
+
+(*VERIFICAR SE EMERGENCIA E AUTOMATICO ESTAO OK E SENSOR FUNCIONANDO*)
+
+SOR  [0,1] (**) (**)  XIC  [1,0] (*_IO_EM_DI_00*) (*EMERGENCIA*)  XIC  [2,0] (*_IO_EM_DI_09*) (*AUTOMATICO*)  XIC  [3,0] (*_IO_EM_DI_02*) (*SENSOR_02_B*)  OTE  [4,0] (*ACIONAR_B*) (**)
+EOR [5,0]
+
+
+(*ACIONAR VENTILADOR ARIA A NUMERO 1*)
+
+SOR  [0,3] (**) (**)  XIC  [1,0] (*ACIONAR_B*) (**)  FB  [2,0] (*TONOFF*) (*ON_OFF_DELAY_b02*) ( (*IN:*)(**) (**)  , (*PT:*)(*T_ATRASO_ON_VTB01*) (**)  , (*PTOF:*)(*T_ATRASO_OF_VTB01*) (**) ; (*Q:*)(**) (**)  , (*ET:*)(*TEMP_VTB01*) (**) )  OTE  [5,0] (*M_VT_B01*) (**)
+EOR [6,0]
+
+
+(*ACIONAR VENTILADOR ARIA A NUMERO 2*)
+
+SOR  [0,7] (**) (**)  XIC  [1,0] (*M_VT_B01*) (**)  FB  [2,0] (*TONOFF*) (*ON_OFF_DELAY_b01*) ( (*IN:*)(**) (**)  , (*PT:*)(*T_ATRASO_ON_VTB02*) (**)  , (*PTOF:*)(*T_ATRASO_OF_VTB02*) (**) ; (*Q:*)(**) (**)  , (*ET:*)(*TEMP_VTB02*) (**) )  OTE  [5,0] (*M_VT_B02*) (**)
+EOR [6,0]
+
+
+(*ACIONAR BOMBA  NUMERO 1*)
+
+SOR  [0,11] (**) (**)  XIC  [1,0] (*M_VT_B02*) (**)  
+ BST  
+ BST  OTE  [2,0] (*LIGAR_BOMBA_01.1*) (**)
+   NXB  OTE  [2,1] (*LIGAR_BOMBA_02.1*) (**)
+ BND
+
+   NXB  OTE  [2,2] (*LIGAR_BOMBA_03.1*) (**)
+ BND
+
+EOR [3,0]
+
+
+(**)
+
+SOR  [0,15] (**) (**)
+EOR [1,0]
+
+
+(**)
+
+SOR  [0,16] (**) (**)
+EOR [1,0]
+EOF
+#end_info
+END_FUNCTION_BLOCK

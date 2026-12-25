@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ProjectElements>
+  <AcfElementGuid Guid="005368c4-b0ec-4a17-874e-1eaefcc0f685">
+    <File>ACINAR_VNT_H.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="0a3feb24-6002-4ccc-b9ac-431b867d7041">
+    <File>ACINAR_VNT_D.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="1cdee4a9-881e-4f05-a627-241868ca00be">
+    <File>ACINAR_VNT_A.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="1eaaa457-cf1a-4304-a699-98b07d10bb7d">
+    <File>ACINAR_VNT_F.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="25748fe9-a8f7-47f6-8b5c-0e3696644814">
+    <File>ACINAR_VNT_C.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="283e6bf6-784d-4177-a796-6da6712a96e6">
+    <File>MEM.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="85a45406-e735-4587-9f31-2db8573f2e85">
+    <File>ACINAR_VNT_B.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="bb5dacf7-51e8-4587-98d3-7333f5541015">
+    <File>ACINAR_VNT_G.AcfMlge</File>
+  </AcfElementGuid>
+  <AcfElementGuid Guid="c9ab7996-1935-466a-8ec5-323e47901532">
+    <File>ACINAR_VNT_E.AcfMlge</File>
+  </AcfElementGuid>
+</ProjectElements>

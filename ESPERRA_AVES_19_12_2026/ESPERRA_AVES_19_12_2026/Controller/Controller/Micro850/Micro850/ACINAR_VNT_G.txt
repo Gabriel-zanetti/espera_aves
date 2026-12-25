@@ -1,0 +1,91 @@
+(****** QuickLD compiler *******************************)
+(****** Copyright Rockwell Automation Canada, Ltd ******)
+(****** ST *********************************************)
+
+(*************** Rung **********************************)
+(*VERIFICAR SE EMERGENCIA E AUTOMATICO ESTAO OK E SENSOR FUNCIONANDO*)
+__STEPPRAGMA
+0,1
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+ACIONAR_G := _IO_EM_DI_00 AND _IO_EM_DI_09 AND _IO_EM_DI_07 ;
+
+(*************** Code for the end of Rung **************)
+__GL __LG0001 ;
+
+
+(*************** Rung **********************************)
+(*ACIONAR VENTILADOR ARIA A NUMERO 1*)
+__STEPPRAGMA
+0,3
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+(* FB call: TONOFF *)
+ON_OFF_DELAY_A02(ACIONAR_G, T_ON_DELAY_VTG01, T_OFF_DELAY_VTG01) ;
+TEMP_VTG01 := ON_OFF_DELAY_A02.ET ;
+M_VT_G01 := ON_OFF_DELAY_A02.Q ;
+
+(*************** Code for the end of Rung **************)
+__GL __LG0002 ;
+
+
+(*************** Rung **********************************)
+(*ACIONAR VENTILADOR ARIA A NUMERO 2*)
+__STEPPRAGMA
+0,7
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+(* FB call: TONOFF *)
+ON_OFF_DELAY_A01(M_VT_G01, T_ON_DELAY_VTG02, T_OFF_DELAY_VTG02) ;
+TEMP_VTG02 := ON_OFF_DELAY_A01.ET ;
+M_VT_G02 := ON_OFF_DELAY_A01.Q ;
+
+(*************** Code for the end of Rung **************)
+__GL __LG0003 ;
+
+
+(*************** Rung **********************************)
+(*ACIONAR BOMBA  NUMERO 1*)
+__STEPPRAGMA
+0,11
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+__EDTB1 := M_VT_G02 ;
+LIGAR_BOMBA_01.6 := __EDTB1 ;
+LIGAR_BOMBA_02.6 := __EDTB1 ;
+LIGAR_BOMBA_03.6 := __EDTB1 ;
+
+(*************** Code for the end of Rung **************)
+__GL __LG0004 ;
+
+
+(*************** Rung **********************************)
+(**)
+__STEPPRAGMA
+0,15
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+
+(*************** Code for the end of Rung **************)
+__GL __LG0005 ;
+
+
+(*************** Rung **********************************)
+(**)
+__STEPPRAGMA
+0,16
+__ENDSTEPPRAGMA
+(*Label :*)(**)
+
+(*************** Code for the end of Rung **************)
+__GL __LG0006 ;
+
+
+(*************** Code for the end of File **************)
+__GL __LG0000 ;
+
+
+
+(*************** Local Symbols table *******************)
+(* __EDTB1 *)
+
